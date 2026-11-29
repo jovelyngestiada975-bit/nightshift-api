@@ -11,6 +11,7 @@ function toJson(shift) {
     title: shift.title,
     difficulty: shift.difficulty,
     is_public: shift.is_public,
+    cover_path: shift.cover_path || null,
     host_id: shift.host_id,
     created_at: shift.created_at,
   };
@@ -50,6 +51,12 @@ async function update(req, res) {
   res.status(200).json(toJson(shift));
 }
 
+async function uploadCover(req, res) {
+  const { id } = matchedData(req, { locations: ['params'] });
+  const shift = await shiftService.uploadCover(id, req.file.filename, req.user);
+  res.status(200).json(toJson(shift));
+}
+
 async function remove(req, res) {
   const { id } = matchedData(req);
   await shiftService.remove(id, req.user);
@@ -61,5 +68,6 @@ module.exports = {
   get,
   create,
   update,
+  uploadCover,
   remove,
 };

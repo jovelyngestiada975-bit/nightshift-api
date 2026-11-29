@@ -45,6 +45,14 @@ async function update(id, changes, user) {
   return shiftRepository.update(shift, changes);
 }
 
+async function uploadCover(id, filename, user) {
+  const shift = await findOrFail(id);
+  if (!isOwner(shift, user)) {
+    throw forbidden('This shift belongs to another host.');
+  }
+  return shiftRepository.update(shift, { cover_path: `/uploads/covers/${filename}` });
+}
+
 async function remove(id, user) {
   const shift = await findOrFail(id);
   if (!isOwner(shift, user)) {
@@ -58,5 +66,6 @@ module.exports = {
   get,
   create,
   update,
+  uploadCover,
   remove,
 };

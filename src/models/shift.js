@@ -27,6 +27,10 @@ module.exports = (sequelize, DataTypes) =>
         allowNull: false,
         defaultValue: false,
       },
+      cover_path: {
+        type: DataTypes.STRING(255),
+        allowNull: true,
+      },
     },
     {
       tableName: 'shifts',
