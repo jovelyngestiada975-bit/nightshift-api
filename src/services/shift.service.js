@@ -15,10 +15,11 @@ function isOwner(shift, user) {
   return shift.host_id === user.user_id || user.role === 'ADMIN';
 }
 
-function list(user) {
-  return user.role === 'ADMIN'
-    ? shiftRepository.findAll()
-    : shiftRepository.findAllByHost(user.user_id);
+function list(user, query = {}) {
+  return shiftRepository.findPage({
+    ...query,
+    hostId: user.role === 'ADMIN' ? null : user.user_id,
+  });
 }
 
 async function get(id, user) {

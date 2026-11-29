@@ -2,8 +2,8 @@
 
 const { matchedData } = require('express-validator');
 const shiftService = require('../services/shift.service');
+const { envelope } = require('../utils/paginate');
 
-// toJson: Ang pinapayagan lang na fields na makita ng client
 function toJson(shift) {
   return {
     id: shift.shift_id,
@@ -16,8 +16,11 @@ function toJson(shift) {
 }
 
 async function list(req, res) {
-  const shifts = await shiftService.list(req.user);
-  res.status(200).json(shifts.map(toJson));
+  const query = matchedData(req, { locations: ['query'] });
+  const page = query.page || 1;
+  const limit = query.limit || 10;
+  const { rows, count } = await shiftService.list(req.user, query);
+  res.status(200).json(envelope(rows.map(toJson), count, { page, limit }));
 }
 
 async function get(req, res) {

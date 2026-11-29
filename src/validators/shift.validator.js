@@ -1,6 +1,7 @@
 'use strict';
 
-const { body, param } = require('express-validator');
+const { body, param, query } = require('express-validator');
+const { pageRules, sortRules } = require('./list.validator');
 
 const idParam = param('id')
   .isInt({ min: 1 })
@@ -35,6 +36,19 @@ const isPublic = () =>
     .isBoolean({ strict: true })
     .withMessage('is_public must be true or false');
 
+const listRules = [
+  ...pageRules,
+  ...sortRules(['shift_id', 'title', 'difficulty', 'created_at']),
+  query('q')
+    .optional()
+    .isString()
+    .withMessage('q must be text')
+    .bail()
+    .trim()
+    .isLength({ max: 100 })
+    .withMessage('q must be at most 100 characters long'),
+];
+
 const createRules = [title(), difficulty(), isPublic()];
 
 const updateRules = [
@@ -53,6 +67,7 @@ const updateRules = [
 
 module.exports = {
   idParam,
+  listRules,
   createRules,
   updateRules,
 };
