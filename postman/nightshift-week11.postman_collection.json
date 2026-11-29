@@ -1,7 +1,7 @@
 {
   "info": {
     "_postman_id": "23f3ff11-bd71-498f-ae41-a05909102a2b",
-    "name": "NightShift API - Week 12",
+    "name": "NightShift API - Week 13",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "item": [
@@ -26,9 +26,7 @@
           ],
           "request": {
             "method": "POST",
-            "header": [
-              { "key": "Content-Type", "value": "application/json" }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"school_id\": \"{{admin}}\",\n  \"password\": \"{{demoPassword}}\"\n}",
@@ -58,9 +56,7 @@
           ],
           "request": {
             "method": "POST",
-            "header": [
-              { "key": "Content-Type", "value": "application/json" }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"school_id\": \"{{host}}\",\n  \"password\": \"{{demoPassword}}\"\n}",
@@ -90,9 +86,7 @@
           ],
           "request": {
             "method": "POST",
-            "header": [
-              { "key": "Content-Type", "value": "application/json" }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"school_id\": \"{{otherHost}}\",\n  \"password\": \"{{demoPassword}}\"\n}",
@@ -122,9 +116,7 @@
           ],
           "request": {
             "method": "POST",
-            "header": [
-              { "key": "Content-Type", "value": "application/json" }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"school_id\": \"{{player1}}\",\n  \"password\": \"{{demoPassword}}\"\n}",
@@ -154,9 +146,7 @@
           ],
           "request": {
             "method": "POST",
-            "header": [
-              { "key": "Content-Type", "value": "application/json" }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"school_id\": \"{{player2}}\",\n  \"password\": \"{{demoPassword}}\"\n}",
@@ -194,9 +184,7 @@
           ],
           "request": {
             "method": "POST",
-            "header": [
-              { "key": "Content-Type", "value": "application/json" }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"school_id\": \"2099-3001\",\n  \"full_name\": \"Mira Santos\",\n  \"email\": \"mira.santos@nightshift.test\",\n  \"password\": \"NightShift-2026\"\n}",
@@ -225,9 +213,7 @@
           ],
           "request": {
             "method": "POST",
-            "header": [
-              { "key": "Content-Type", "value": "application/json" }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"school_id\": \"2099-3001\",\n  \"full_name\": \"Toby Reyes\",\n  \"email\": \"toby.reyes@nightshift.test\",\n  \"password\": \"NightShift-2026\"\n}",
@@ -256,9 +242,7 @@
           ],
           "request": {
             "method": "POST",
-            "header": [
-              { "key": "Content-Type", "value": "application/json" }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"school_id\": \"2099-3002\",\n  \"full_name\": \"Toby Reyes\",\n  \"email\": \"mira.santos@nightshift.test\",\n  \"password\": \"NightShift-2026\"\n}",
@@ -288,9 +272,7 @@
           ],
           "request": {
             "method": "POST",
-            "header": [
-              { "key": "Content-Type", "value": "application/json" }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"school_id\": \"2099-3003\",\n  \"full_name\": \"Lara Lim\",\n  \"email\": \"lara.lim@nightshift.test\",\n  \"password\": \"NightShift-2026\",\n  \"role\": \"ADMIN\"\n}",
@@ -319,9 +301,7 @@
           ],
           "request": {
             "method": "POST",
-            "header": [
-              { "key": "Content-Type", "value": "application/json" }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"school_id\": \"2099-3004\",\n  \"full_name\": \"Weak Pass\",\n  \"email\": \"weak@nightshift.test\",\n  \"password\": \"abc\"\n}",
@@ -351,9 +331,7 @@
           ],
           "request": {
             "method": "POST",
-            "header": [
-              { "key": "Content-Type", "value": "application/json" }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"school_id\": \"{{player1}}\",\n  \"password\": \"WrongPassword123\"\n}",
@@ -383,9 +361,7 @@
           ],
           "request": {
             "method": "POST",
-            "header": [
-              { "key": "Content-Type", "value": "application/json" }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"school_id\": \"2099-9999\",\n  \"password\": \"WrongPassword123\"\n}",
@@ -415,9 +391,7 @@
           ],
           "request": {
             "method": "GET",
-            "header": [
-              { "key": "Authorization", "value": "Bearer {{player1Token}}" }
-            ],
+            "header": [{ "key": "Authorization", "value": "Bearer {{player1Token}}" }],
             "url": {
               "raw": "{{baseUrl}}/auth/me",
               "host": ["{{baseUrl}}"],
@@ -465,9 +439,7 @@
           ],
           "request": {
             "method": "GET",
-            "header": [
-              { "key": "Authorization", "value": "Bearer invalid.token.value" }
-            ],
+            "header": [{ "key": "Authorization", "value": "Bearer invalid.token.value" }],
             "url": {
               "raw": "{{baseUrl}}/auth/me",
               "host": ["{{baseUrl}}"],
@@ -491,9 +463,7 @@
           ],
           "request": {
             "method": "GET",
-            "header": [
-              { "key": "X-Demo-User", "value": "{{player1}}" }
-            ],
+            "header": [{ "key": "X-Demo-User", "value": "{{player1}}" }],
             "url": {
               "raw": "{{baseUrl}}/auth/me",
               "host": ["{{baseUrl}}"],
@@ -517,9 +487,7 @@
           ],
           "request": {
             "method": "GET",
-            "header": [
-              { "key": "Authorization", "value": "Bearer {{player1Token}}" }
-            ],
+            "header": [{ "key": "Authorization", "value": "Bearer {{player1Token}}" }],
             "url": {
               "raw": "{{baseUrl}}/users",
               "host": ["{{baseUrl}}"],
@@ -543,9 +511,7 @@
           ],
           "request": {
             "method": "GET",
-            "header": [
-              { "key": "Authorization", "value": "Bearer {{adminToken}}" }
-            ],
+            "header": [{ "key": "Authorization", "value": "Bearer {{adminToken}}" }],
             "url": {
               "raw": "{{baseUrl}}/users",
               "host": ["{{baseUrl}}"],
@@ -663,9 +629,7 @@
             {
               "listen": "test",
               "script": {
-                "exec": [
-                  "pm.test('Status is 400', function () { pm.response.to.have.status(400); });"
-                ],
+                "exec": ["pm.test('Status is 400', function () { pm.response.to.have.status(400); });"],
                 "type": "text/javascript"
               }
             }
@@ -695,9 +659,7 @@
             {
               "listen": "test",
               "script": {
-                "exec": [
-                  "pm.test('Status is 403', function () { pm.response.to.have.status(403); });"
-                ],
+                "exec": ["pm.test('Status is 403', function () { pm.response.to.have.status(403); });"],
                 "type": "text/javascript"
               }
             }
@@ -727,18 +689,14 @@
             {
               "listen": "test",
               "script": {
-                "exec": [
-                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });"
-                ],
+                "exec": ["pm.test('Status is 200', function () { pm.response.to.have.status(200); });"],
                 "type": "text/javascript"
               }
             }
           ],
           "request": {
             "method": "GET",
-            "header": [
-              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
-            ],
+            "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
             "url": {
               "raw": "{{baseUrl}}/shifts",
               "host": ["{{baseUrl}}"],
@@ -753,18 +711,14 @@
             {
               "listen": "test",
               "script": {
-                "exec": [
-                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });"
-                ],
+                "exec": ["pm.test('Status is 200', function () { pm.response.to.have.status(200); });"],
                 "type": "text/javascript"
               }
             }
           ],
           "request": {
             "method": "GET",
-            "header": [
-              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
-            ],
+            "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
             "url": {
               "raw": "{{baseUrl}}/shifts/{{shiftId}}",
               "host": ["{{baseUrl}}"],
@@ -779,18 +733,14 @@
             {
               "listen": "test",
               "script": {
-                "exec": [
-                  "pm.test('Status is 404', function () { pm.response.to.have.status(404); });"
-                ],
+                "exec": ["pm.test('Status is 404', function () { pm.response.to.have.status(404); });"],
                 "type": "text/javascript"
               }
             }
           ],
           "request": {
             "method": "GET",
-            "header": [
-              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
-            ],
+            "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
             "url": {
               "raw": "{{baseUrl}}/shifts/9999",
               "host": ["{{baseUrl}}"],
@@ -805,9 +755,7 @@
             {
               "listen": "test",
               "script": {
-                "exec": [
-                  "pm.test('Status is 403', function () { pm.response.to.have.status(403); });"
-                ],
+                "exec": ["pm.test('Status is 403', function () { pm.response.to.have.status(403); });"],
                 "type": "text/javascript"
               }
             }
@@ -837,9 +785,7 @@
             {
               "listen": "test",
               "script": {
-                "exec": [
-                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });"
-                ],
+                "exec": ["pm.test('Status is 200', function () { pm.response.to.have.status(200); });"],
                 "type": "text/javascript"
               }
             }
@@ -902,22 +848,436 @@
             {
               "listen": "test",
               "script": {
-                "exec": [
-                  "pm.test('Status is 204', function () { pm.response.to.have.status(204); });"
-                ],
+                "exec": ["pm.test('Status is 204', function () { pm.response.to.have.status(204); });"],
                 "type": "text/javascript"
               }
             }
           ],
           "request": {
             "method": "DELETE",
-            "header": [
-              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
-            ],
+            "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
             "url": {
               "raw": "{{baseUrl}}/shifts/{{tempShiftId}}",
               "host": ["{{baseUrl}}"],
               "path": ["shifts", "{{tempShiftId}}"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Question bank",
+      "item": [
+        {
+          "name": "1. Paging shifts (?page=1&limit=2)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "const body = pm.response.json();",
+                  "pm.test('Has data and meta', function () { pm.expect(body.data).to.be.an('array'); pm.expect(body.meta.page).to.eql(1); pm.expect(body.meta.limit).to.eql(2); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/shifts?page=1&limit=2",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts"],
+              "query": [
+                { "key": "page", "value": "1" },
+                { "key": "limit", "value": "2" }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "2. Empty search (?q=no-such-shift)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('Empty array', function () { pm.expect(pm.response.json().data).to.have.lengthOf(0); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/shifts?q=no-such-shift-xyz",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts"],
+              "query": [{ "key": "q", "value": "no-such-shift-xyz" }]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "3. Bad sort column rejected (400)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 400', function () { pm.response.to.have.status(400); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/shifts?sort=password_hash",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts"],
+              "query": [{ "key": "sort", "value": "password_hash" }]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "4. Host creates question 1 in transaction (201)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', function () { pm.response.to.have.status(201); });",
+                  "const q = pm.response.json();",
+                  "pm.test('Has 4 choices', function () { pm.expect(q.choices).to.have.lengthOf(4); });",
+                  "pm.collectionVariables.set('questionId', String(q.id));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"prompt\": \"Which hallway leads directly to the Emergency Breaker?\",\n  \"time_limit_sec\": 20,\n  \"base_points\": 1000,\n  \"choices\": [\n    { \"body\": \"West Corridor\", \"is_correct\": true },\n    { \"body\": \"East Stairwell\", \"is_correct\": false },\n    { \"body\": \"North Balcony\", \"is_correct\": false },\n    { \"body\": \"Basement Hatch\", \"is_correct\": false }\n  ]\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{shiftId}}/questions",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{shiftId}}", "questions"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "5. Two correct choices rejected (400)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 400', function () { pm.response.to.have.status(400); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"prompt\": \"Invalid multiple correct question?\",\n  \"choices\": [\n    { \"body\": \"Option A\", \"is_correct\": true },\n    { \"body\": \"Option B\", \"is_correct\": true }\n  ]\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{shiftId}}/questions",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{shiftId}}", "questions"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "6. Player cannot add question (403)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 403', function () { pm.response.to.have.status(403); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{player1Token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"prompt\": \"Blocked player question\",\n  \"choices\": [\n    { \"body\": \"Yes\", \"is_correct\": true },\n    { \"body\": \"No\", \"is_correct\": false }\n  ]\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{shiftId}}/questions",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{shiftId}}", "questions"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "7. List questions of shift (200)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('Returns array', function () { pm.expect(pm.response.json()).to.be.an('array').that.is.not.empty; });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{shiftId}}/questions",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{shiftId}}", "questions"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "8. Read shift with ?include=questions (200)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('Includes questions', function () { pm.expect(pm.response.json().questions).to.be.an('array').that.is.not.empty; });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{shiftId}}?include=questions",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{shiftId}}"],
+              "query": [{ "key": "include", "value": "questions" }]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "9. Host updates question (200)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"time_limit_sec\": 25\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{shiftId}}/questions/{{questionId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{shiftId}}", "questions", "{{questionId}}"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "10. Host creates temp question for delete (201)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', function () { pm.response.to.have.status(201); });",
+                  "pm.collectionVariables.set('tempQuestionId', String(pm.response.json().id));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"prompt\": \"Temporary question to delete?\",\n  \"choices\": [\n    { \"body\": \"True\", \"is_correct\": true },\n    { \"body\": \"False\", \"is_correct\": false }\n  ]\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{shiftId}}/questions",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{shiftId}}", "questions"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "11. Host deletes temp question (204)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 204', function () { pm.response.to.have.status(204); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{shiftId}}/questions/{{tempQuestionId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{shiftId}}", "questions", "{{tempQuestionId}}"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "12. Host uploads valid PNG cover (200)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('cover_path set', function () { pm.expect(pm.response.json().cover_path).to.include('/uploads/covers/'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                { "key": "cover", "type": "file", "src": "postman/fixtures/cover.png" }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{shiftId}}/cover",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{shiftId}}", "cover"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "13. Upload wrong file type rejected (400)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 400', function () { pm.response.to.have.status(400); });",
+                  "pm.test('Code is INVALID_FILE_TYPE', function () { pm.expect(pm.response.json().error.code).to.eql('INVALID_FILE_TYPE'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                { "key": "cover", "type": "file", "src": "postman/fixtures/not-a-picture.txt" }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{shiftId}}/cover",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{shiftId}}", "cover"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "14. Upload file too large rejected (413)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 413', function () { pm.response.to.have.status(413); });",
+                  "pm.test('Code is FILE_TOO_LARGE', function () { pm.expect(pm.response.json().error.code).to.eql('FILE_TOO_LARGE'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                { "key": "cover", "type": "file", "src": "postman/fixtures/too-big.png" }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{shiftId}}/cover",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{shiftId}}", "cover"]
             }
           },
           "response": []
@@ -966,9 +1326,7 @@
             {
               "listen": "test",
               "script": {
-                "exec": [
-                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });"
-                ],
+                "exec": ["pm.test('Status is 200', function () { pm.response.to.have.status(200); });"],
                 "type": "text/javascript"
               }
             }
@@ -1056,9 +1414,7 @@
             {
               "listen": "test",
               "script": {
-                "exec": [
-                  "pm.test('Status is 409 NICKNAME_TAKEN', function () { pm.response.to.have.status(409); });"
-                ],
+                "exec": ["pm.test('Status is 409 NICKNAME_TAKEN', function () { pm.response.to.have.status(409); });"],
                 "type": "text/javascript"
               }
             }
@@ -1088,9 +1444,7 @@
             {
               "listen": "test",
               "script": {
-                "exec": [
-                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });"
-                ],
+                "exec": ["pm.test('Status is 200', function () { pm.response.to.have.status(200); });"],
                 "type": "text/javascript"
               }
             }
@@ -1120,9 +1474,7 @@
             {
               "listen": "test",
               "script": {
-                "exec": [
-                  "pm.test('Status is 409 SESSION_NOT_JOINABLE', function () { pm.response.to.have.status(409); });"
-                ],
+                "exec": ["pm.test('Status is 409 SESSION_NOT_JOINABLE', function () { pm.response.to.have.status(409); });"],
                 "type": "text/javascript"
               }
             }
@@ -1152,9 +1504,7 @@
             {
               "listen": "test",
               "script": {
-                "exec": [
-                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });"
-                ],
+                "exec": ["pm.test('Status is 200', function () { pm.response.to.have.status(200); });"],
                 "type": "text/javascript"
               }
             }
@@ -1166,6 +1516,39 @@
               "raw": "{{baseUrl}}/sessions/{{code}}/players",
               "host": ["{{baseUrl}}"],
               "path": ["sessions", "{{code}}", "players"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "9. Edit shift already used in a game (409)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test('Status is 409', function () { pm.response.to.have.status(409); });",
+                  "pm.test('Code is SHIFT_IN_USE', function () { pm.expect(pm.response.json().error.code).to.eql('SHIFT_IN_USE'); });"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"prompt\": \"Cannot edit frozen shift\",\n  \"choices\": [\n    { \"body\": \"Yes\", \"is_correct\": true },\n    { \"body\": \"No\", \"is_correct\": false }\n  ]\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{shiftId}}/questions",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{shiftId}}", "questions"]
             }
           },
           "response": []
@@ -1190,6 +1573,8 @@
     { "key": "promotedUserId", "value": "" },
     { "key": "shiftId", "value": "1" },
     { "key": "tempShiftId", "value": "" },
+    { "key": "questionId", "value": "" },
+    { "key": "tempQuestionId", "value": "" },
     { "key": "code", "value": "" }
   ]
 }

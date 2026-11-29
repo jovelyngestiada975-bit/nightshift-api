@@ -17,6 +17,16 @@ One entry per milestone, written the week you did it. Newest at the bottom.
 - AI tools: Used an AI coding assistant to debug `EADDRINUSE` / `env.bcryptRounds` / Newman 401 mismatches and to structure step-by-step M1 files while testing and verifying every endpoint locally.
 
 ## M2 · The question bank
+- Dates worked: [e.g. Nov 29, 2026] · Time spent: [e.g. 4 hours]
+- Goal: Add offset pagination, allow-listed sorting, search, transaction-safe nested questions/choices, and safe cover image uploads to shifts.
+- What I built: `db/migrations/...-create-questions-and-choices.js`, `db/migrations/...-add-cover-to-shifts.js`, `db/seeders/...-demo-questions.js`, `src/models/question.js`, `src/models/choice.js`, `src/repositories/question.repository.js`, `src/services/question.service.js`, `src/validators/question.validator.js`, `src/controllers/question.controller.js`, `src/routes/question.routes.js`, updated `shift` module + `src/app.js` `/uploads` static serving, and the `"Question bank"` Postman folder (53 total requests).
+- Evidence: [PR # link after opening PR] · `36f9502`, `b852da4`, `590e3fd`
+- Problem I hit: Accidentally created `question.service.js` inside `src/repositories/` instead of `src/services/`, causing `MODULE_NOT_FOUND` on server startup, and running Newman without `db:reset` caused stale `409` collisions from earlier test runs.
+- How I solved it: Removed the stray file with `git rm`, moved the service to `src/services/question.service.js`, generated a >1 MB PNG fixture (`postman/fixtures/too-big.png`) for the 413 upload test, and verified 53/53 passing after `npm run db:reset`.
+- Decision I made and why: Made `PUT /shifts/:id/cover` store only the server-generated `/uploads/covers/...` path and reject shifts already linked to a `GameSession` with `409 SHIFT_IN_USE` when editing questions. The cost is that hosts must clone or create a new shift once a game has started using it, keeping historical game questions consistent.
+- Changes to my design set: Added `questions` and `choices` tables, `shifts.cover_path`, query parameters (`page`, `limit`, `sort`, `order`, `q`, `include=questions`), and nested `/shifts/:id/questions` + `/shifts/:id/cover` endpoints.
+- What I would explain to a classmate: Creating a question and its choices runs inside `sequelize.transaction(...)` with `{ transaction: t }` passed to every query so if saving choices fails, the question row rolls back and never leaves an empty question behind.
+- AI tools: Used an AI coding assistant to structure the migration, Sequelize transaction service, and Postman multipart upload tests while running and verifying all 53 requests locally.
 
 ## M3 · Gameplay
 
