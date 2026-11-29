@@ -15,14 +15,18 @@ function isOwner(shift, user) {
   return shift.host_id === user.user_id || user.role === 'ADMIN';
 }
 
-function list(user) {
-  return user.role === 'ADMIN'
-    ? shiftRepository.findAll()
-    : shiftRepository.findAllByHost(user.user_id);
+function list(user, query = {}) {
+  return shiftRepository.findPage({
+    ...query,
+    hostId: user.role === 'ADMIN' ? null : user.user_id,
+  });
 }
 
-async function get(id, user) {
-  const shift = await findOrFail(id);
+async function get(id, user, { includeQuestions = false } = {}) {
+  const shift = await shiftRepository.findById(id, { includeQuestions });
+  if (!shift) {
+    throw notFound('SHIFT_NOT_FOUND', `No shift has the id ${id}.`);
+  }
   if (!isOwner(shift, user) && !shift.is_public) {
     throw forbidden('This shift belongs to another host.');
   }
@@ -41,6 +45,14 @@ async function update(id, changes, user) {
   return shiftRepository.update(shift, changes);
 }
 
+async function uploadCover(id, filename, user) {
+  const shift = await findOrFail(id);
+  if (!isOwner(shift, user)) {
+    throw forbidden('This shift belongs to another host.');
+  }
+  return shiftRepository.update(shift, { cover_path: `/uploads/covers/${filename}` });
+}
+
 async function remove(id, user) {
   const shift = await findOrFail(id);
   if (!isOwner(shift, user)) {
@@ -54,5 +66,6 @@ module.exports = {
   get,
   create,
   update,
+  uploadCover,
   remove,
 };
