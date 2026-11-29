@@ -3,9 +3,10 @@
 const { matchedData } = require('express-validator');
 const shiftService = require('../services/shift.service');
 const { envelope } = require('../utils/paginate');
+const { toJson: questionToJson } = require('./question.controller');
 
 function toJson(shift) {
-  return {
+  const out = {
     id: shift.shift_id,
     title: shift.title,
     difficulty: shift.difficulty,
@@ -13,6 +14,10 @@ function toJson(shift) {
     host_id: shift.host_id,
     created_at: shift.created_at,
   };
+  if (Array.isArray(shift.questions)) {
+    out.questions = shift.questions.map(questionToJson);
+  }
+  return out;
 }
 
 async function list(req, res) {
@@ -24,8 +29,11 @@ async function list(req, res) {
 }
 
 async function get(req, res) {
-  const { id } = matchedData(req);
-  const shift = await shiftService.get(id, req.user);
+  const { id } = matchedData(req, { locations: ['params'] });
+  const { include } = matchedData(req, { locations: ['query'] });
+  const shift = await shiftService.get(id, req.user, {
+    includeQuestions: include === 'questions',
+  });
   res.status(200).json(toJson(shift));
 }
 

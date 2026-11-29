@@ -10,6 +10,11 @@ function findById(id) {
   return GameSession.findByPk(id);
 }
 
+async function existsForShift(shiftId) {
+  const count = await GameSession.count({ where: { shift_id: shiftId } });
+  return count > 0;
+}
+
 function create(data) {
   return GameSession.create(data);
 }
@@ -21,6 +26,7 @@ function update(session, changes) {
 module.exports = {
   findByCode,
   findById,
+  existsForShift,
   create,
   update,
 };

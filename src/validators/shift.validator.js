@@ -49,6 +49,14 @@ const listRules = [
     .withMessage('q must be at most 100 characters long'),
 ];
 
+const getRules = [
+  idParam,
+  query('include')
+    .optional()
+    .equals('questions')
+    .withMessage('include must be questions'),
+];
+
 const createRules = [title(), difficulty(), isPublic()];
 
 const updateRules = [
@@ -68,6 +76,7 @@ const updateRules = [
 module.exports = {
   idParam,
   listRules,
+  getRules,
   createRules,
   updateRules,
 };

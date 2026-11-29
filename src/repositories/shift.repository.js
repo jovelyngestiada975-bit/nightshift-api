@@ -1,7 +1,7 @@
 'use strict';
 
 const { Op } = require('sequelize');
-const { Shift } = require('../models');
+const { Shift, Question, Choice } = require('../models');
 const { toOffset } = require('../utils/paginate');
 
 function findPage({ hostId, page = 1, limit = 10, sort = 'shift_id', order = 'asc', q }) {
@@ -23,8 +23,23 @@ function findPage({ hostId, page = 1, limit = 10, sort = 'shift_id', order = 'as
   });
 }
 
-function findById(id) {
-  return Shift.findByPk(id);
+function findById(id, { includeQuestions = false } = {}) {
+  if (!includeQuestions) {
+    return Shift.findByPk(id);
+  }
+  return Shift.findByPk(id, {
+    include: [
+      {
+        model: Question,
+        as: 'questions',
+        include: [{ model: Choice, as: 'choices' }],
+      },
+    ],
+    order: [
+      [{ model: Question, as: 'questions' }, 'position', 'ASC'],
+      [{ model: Question, as: 'questions' }, { model: Choice, as: 'choices' }, 'position', 'ASC'],
+    ],
+  });
 }
 
 function create(data) {

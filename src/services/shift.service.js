@@ -22,8 +22,11 @@ function list(user, query = {}) {
   });
 }
 
-async function get(id, user) {
-  const shift = await findOrFail(id);
+async function get(id, user, { includeQuestions = false } = {}) {
+  const shift = await shiftRepository.findById(id, { includeQuestions });
+  if (!shift) {
+    throw notFound('SHIFT_NOT_FOUND', `No shift has the id ${id}.`);
+  }
   if (!isOwner(shift, user) && !shift.is_public) {
     throw forbidden('This shift belongs to another host.');
   }
