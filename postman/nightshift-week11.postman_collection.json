@@ -205,9 +205,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 409', function () { pm.response.to.have.status(409); });"
-                ]
+                "exec": ["pm.test('Status is 409', function () { pm.response.to.have.status(409); });"]
               }
             }
           ],
@@ -234,9 +232,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 409', function () { pm.response.to.have.status(409); });"
-                ]
+                "exec": ["pm.test('Status is 409', function () { pm.response.to.have.status(409); });"]
               }
             }
           ],
@@ -293,9 +289,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 400', function () { pm.response.to.have.status(400); });"
-                ]
+                "exec": ["pm.test('Status is 400', function () { pm.response.to.have.status(400); });"]
               }
             }
           ],
@@ -407,9 +401,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 401', function () { pm.response.to.have.status(401); });"
-                ]
+                "exec": ["pm.test('Status is 401', function () { pm.response.to.have.status(401); });"]
               }
             }
           ],
@@ -431,9 +423,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 401', function () { pm.response.to.have.status(401); });"
-                ]
+                "exec": ["pm.test('Status is 401', function () { pm.response.to.have.status(401); });"]
               }
             }
           ],
@@ -455,9 +445,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 401', function () { pm.response.to.have.status(401); });"
-                ]
+                "exec": ["pm.test('Status is 401', function () { pm.response.to.have.status(401); });"]
               }
             }
           ],
@@ -479,9 +467,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 403', function () { pm.response.to.have.status(403); });"
-                ]
+                "exec": ["pm.test('Status is 403', function () { pm.response.to.have.status(403); });"]
               }
             }
           ],
@@ -503,9 +489,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });"
-                ]
+                "exec": ["pm.test('Status is 200', function () { pm.response.to.have.status(200); });"]
               }
             }
           ],
@@ -560,9 +544,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 409', function () { pm.response.to.have.status(409); });"
-                ]
+                "exec": ["pm.test('Status is 409', function () { pm.response.to.have.status(409); });"]
               }
             }
           ],
@@ -932,9 +914,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 400', function () { pm.response.to.have.status(400); });"
-                ]
+                "exec": ["pm.test('Status is 400', function () { pm.response.to.have.status(400); });"]
               }
             }
           ],
@@ -992,9 +972,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 400', function () { pm.response.to.have.status(400); });"
-                ]
+                "exec": ["pm.test('Status is 400', function () { pm.response.to.have.status(400); });"]
               }
             }
           ],
@@ -1024,9 +1002,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 403', function () { pm.response.to.have.status(403); });"
-                ]
+                "exec": ["pm.test('Status is 403', function () { pm.response.to.have.status(403); });"]
               }
             }
           ],
@@ -1107,9 +1083,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });"
-                ]
+                "exec": ["pm.test('Status is 200', function () { pm.response.to.have.status(200); });"]
               }
             }
           ],
@@ -1172,9 +1146,7 @@
               "listen": "test",
               "script": {
                 "type": "text/javascript",
-                "exec": [
-                  "pm.test('Status is 204', function () { pm.response.to.have.status(204); });"
-                ]
+                "exec": ["pm.test('Status is 204', function () { pm.response.to.have.status(204); });"]
               }
             }
           ],
@@ -1208,9 +1180,7 @@
             "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
             "body": {
               "mode": "formdata",
-              "formdata": [
-                { "key": "cover", "type": "file", "src": "postman/fixtures/cover.png" }
-              ]
+              "formdata": [{ "key": "cover", "type": "file", "src": "postman/fixtures/cover.png" }]
             },
             "url": {
               "raw": "{{baseUrl}}/shifts/{{shiftId}}/cover",
@@ -1239,9 +1209,7 @@
             "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
             "body": {
               "mode": "formdata",
-              "formdata": [
-                { "key": "cover", "type": "file", "src": "postman/fixtures/not-a-picture.txt" }
-              ]
+              "formdata": [{ "key": "cover", "type": "file", "src": "postman/fixtures/not-a-picture.txt" }]
             },
             "url": {
               "raw": "{{baseUrl}}/shifts/{{shiftId}}/cover",
@@ -1270,9 +1238,7 @@
             "header": [{ "key": "Authorization", "value": "Bearer {{hostToken}}" }],
             "body": {
               "mode": "formdata",
-              "formdata": [
-                { "key": "cover", "type": "file", "src": "postman/fixtures/too-big.png" }
-              ]
+              "formdata": [{ "key": "cover", "type": "file", "src": "postman/fixtures/too-big.png" }]
             },
             "url": {
               "raw": "{{baseUrl}}/shifts/{{shiftId}}/cover",
@@ -1552,12 +1518,714 @@
             }
           },
           "response": []
+        },
+        {
+          "name": "10. Host closes Module 2 session (200)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.test('Status is 200', function () { pm.response.to.have.status(200); });"],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"CLOSED\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{code}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{code}}"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Play a whole game",
+      "item": [
+        {
+          "name": "1. Host creates shift for gameplay (201)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', function () { pm.response.to.have.status(201); });",
+                  "pm.collectionVariables.set('playShiftId', String(pm.response.json().id));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"NightShift Tournament Run\",\n  \"difficulty\": \"Nightmare\",\n  \"is_public\": true\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/shifts",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "2. Host adds Question 1 (201)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', function () { pm.response.to.have.status(201); });",
+                  "const q = pm.response.json();",
+                  "pm.collectionVariables.set('q1Id', String(q.id));",
+                  "pm.collectionVariables.set('q1CorrectChoiceId', String(q.choices.find(c => c.is_correct).id));",
+                  "pm.collectionVariables.set('q1WrongChoiceId', String(q.choices.find(c => !c.is_correct).id));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"prompt\": \"Which floor houses the NightShift main generator?\",\n  \"time_limit_sec\": 20,\n  \"base_points\": 1000,\n  \"choices\": [\n    { \"body\": \"Basement B2\", \"is_correct\": true },\n    { \"body\": \"3rd Floor Annex\", \"is_correct\": false }\n  ]\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{playShiftId}}/questions",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{playShiftId}}", "questions"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "3. Host adds Question 2 (201)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', function () { pm.response.to.have.status(201); });",
+                  "const q = pm.response.json();",
+                  "pm.collectionVariables.set('q2Id', String(q.id));",
+                  "pm.collectionVariables.set('q2CorrectChoiceId', String(q.choices.find(c => c.is_correct).id));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"prompt\": \"How many seconds before a corrupted camera auto-resets?\",\n  \"time_limit_sec\": 20,\n  \"base_points\": 1000,\n  \"choices\": [\n    { \"body\": \"15 seconds\", \"is_correct\": true },\n    { \"body\": \"90 seconds\", \"is_correct\": false }\n  ]\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/shifts/{{playShiftId}}/questions",
+              "host": ["{{baseUrl}}"],
+              "path": ["shifts", "{{playShiftId}}", "questions"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "4. Host creates full game session (201)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', function () { pm.response.to.have.status(201); });",
+                  "pm.collectionVariables.set('playCode', pm.response.json().code);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"shift_id\": {{playShiftId}}\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "5. Player 1 joins full game (201)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": ["pm.test('Status is 201', function () { pm.response.to.have.status(201); });"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{player1Token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nickname\": \"Runner_Alex\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}/players",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}", "players"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "6. Player 2 joins full game (201)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": ["pm.test('Status is 201', function () { pm.response.to.have.status(201); });"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{player2Token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nickname\": \"Runner_Bea\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}/players",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}", "players"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "7. Host starts full game (200, position 1)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('Starts at question 1', function () { pm.expect(pm.response.json().current_position).to.eql(1); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"RUNNING\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "8. Get Question 1 without is_correct (200)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "const q = pm.response.json();",
+                  "pm.test('is_correct is hidden', function () { q.choices.forEach(c => pm.expect(c).to.not.have.property('is_correct')); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{player1Token}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}/question",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}", "question"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "9. Player 1 answers Question 1 correctly (201)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', function () { pm.response.to.have.status(201); });",
+                  "pm.test('Points awarded', function () { pm.expect(pm.response.json().points_awarded).to.be.above(0); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{player1Token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question_id\": {{q1Id}},\n  \"choice_id\": {{q1CorrectChoiceId}}\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}/answers",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}", "answers"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "10. Player 2 answers Question 1 wrongly (201, 0 pts)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', function () { pm.response.to.have.status(201); });",
+                  "pm.test('Zero points', function () { pm.expect(pm.response.json().points_awarded).to.eql(0); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{player2Token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question_id\": {{q1Id}},\n  \"choice_id\": {{q1WrongChoiceId}}\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}/answers",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}", "answers"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "11. Player 1 answers Question 1 twice (409 ALREADY_ANSWERED)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 409', function () { pm.response.to.have.status(409); });",
+                  "pm.test('Code is ALREADY_ANSWERED', function () { pm.expect(pm.response.json().error.code).to.eql('ALREADY_ANSWERED'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{player1Token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question_id\": {{q1Id}},\n  \"choice_id\": {{q1CorrectChoiceId}}\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}/answers",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}", "answers"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "12. Host cannot skip Question 2 (409 NOT_NEXT_QUESTION)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 409', function () { pm.response.to.have.status(409); });",
+                  "pm.test('Code is NOT_NEXT_QUESTION', function () { pm.expect(pm.response.json().error.code).to.eql('NOT_NEXT_QUESTION'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"current_position\": 3\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "13. Host advances to Question 2 (200)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('At question 2', function () { pm.expect(pm.response.json().current_position).to.eql(2); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"current_position\": 2\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "14. Get Question 2 without is_correct (200)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('Position is 2', function () { pm.expect(pm.response.json().position).to.eql(2); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{player1Token}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}/question",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}", "question"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "15. Player 1 cannot answer old Question 1 (409 NOT_CURRENT_QUESTION)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 409', function () { pm.response.to.have.status(409); });",
+                  "pm.test('Code is NOT_CURRENT_QUESTION', function () { pm.expect(pm.response.json().error.code).to.eql('NOT_CURRENT_QUESTION'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{player1Token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question_id\": {{q1Id}},\n  \"choice_id\": {{q1CorrectChoiceId}}\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}/answers",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}", "answers"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "16. Player 1 answers Question 2 correctly (201)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', function () { pm.response.to.have.status(201); });",
+                  "pm.test('Points awarded', function () { pm.expect(pm.response.json().points_awarded).to.be.above(0); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{player1Token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question_id\": {{q2Id}},\n  \"choice_id\": {{q2CorrectChoiceId}}\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}/answers",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}", "answers"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "17. Player 2 answers Question 2 correctly (201)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', function () { pm.response.to.have.status(201); });",
+                  "pm.test('Points awarded', function () { pm.expect(pm.response.json().points_awarded).to.be.above(0); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{player2Token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question_id\": {{q2Id}},\n  \"choice_id\": {{q2CorrectChoiceId}}\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}/answers",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}", "answers"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "18. Host cannot advance past last question (409 NO_MORE_QUESTIONS)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 409', function () { pm.response.to.have.status(409); });",
+                  "pm.test('Code is NO_MORE_QUESTIONS', function () { pm.expect(pm.response.json().error.code).to.eql('NO_MORE_QUESTIONS'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"current_position\": 3\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "19. Host closes full game (200)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('Status is CLOSED', function () { pm.expect(pm.response.json().status).to.eql('CLOSED'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{hostToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"CLOSED\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "20. Read leaderboard (200)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "const lb = pm.response.json().leaderboard;",
+                  "pm.test('Has 2 ranked players', function () { pm.expect(lb).to.have.lengthOf(2); pm.expect(lb[0].rank).to.eql(1); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/sessions/{{playCode}}/leaderboard?limit=10",
+              "host": ["{{baseUrl}}"],
+              "path": ["sessions", "{{playCode}}", "leaderboard"],
+              "query": [{ "key": "limit", "value": "10" }]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "21. Hub reads /results with played game (200)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', function () { pm.response.to.have.status(200); });",
+                  "const code = pm.collectionVariables.get('playCode');",
+                  "const game = pm.response.json().results.find(g => g.session_code === code);",
+                  "pm.test('Played game is in /results', function () { pm.expect(game).to.be.an('object'); });",
+                  "pm.test('Has completed player', function () { pm.expect(game.players.some(p => p.completed === true)).to.be.true; });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "X-Hub-Key", "value": "{{hubKey}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/results",
+              "host": ["{{baseUrl}}"],
+              "path": ["results"]
+            }
+          },
+          "response": []
         }
       ]
     }
   ],
   "variable": [
     { "key": "baseUrl", "value": "http://localhost:3001/api/v1" },
+    { "key": "hubKey", "value": "dev-hub-key" },
     { "key": "admin", "value": "2099-9001" },
     { "key": "host", "value": "2099-0004" },
     { "key": "otherHost", "value": "2099-0005" },
@@ -1575,6 +2243,13 @@
     { "key": "tempShiftId", "value": "" },
     { "key": "questionId", "value": "" },
     { "key": "tempQuestionId", "value": "" },
-    { "key": "code", "value": "" }
+    { "key": "code", "value": "" },
+    { "key": "playShiftId", "value": "" },
+    { "key": "q1Id", "value": "" },
+    { "key": "q1CorrectChoiceId", "value": "" },
+    { "key": "q1WrongChoiceId", "value": "" },
+    { "key": "q2Id", "value": "" },
+    { "key": "q2CorrectChoiceId", "value": "" },
+    { "key": "playCode", "value": "" }
   ]
 }
