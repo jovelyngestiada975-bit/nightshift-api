@@ -2,43 +2,32 @@
 
 module.exports = {
   async up(queryInterface) {
-    const db = queryInterface.sequelize;
+    const [[existing]] = await queryInterface.sequelize.query(
+      'SELECT COUNT(*)::int AS n FROM player_answers'
+    );
+    if (existing.n > 0) return;
 
-    // Kunin ang mga IDs
-    const [[alex]] = await db.query("SELECT user_id FROM users WHERE school_id = '2099-0001'");
-    const [[beatrix]] = await db.query("SELECT user_id FROM users WHERE school_id = '2099-0002'");
-    const [[charlie]] = await db.query("SELECT user_id FROM users WHERE school_id = '2099-0003'");
+    const [[player]] = await queryInterface.sequelize.query(
+      'SELECT player_id, session_id FROM players ORDER BY player_id ASC LIMIT 1'
+    );
+    const [[choice]] = await queryInterface.sequelize.query(
+      'SELECT choice_id, question_id, is_correct FROM choices WHERE is_correct = true ORDER BY choice_id ASC LIMIT 1'
+    );
+    if (!player || !choice) return;
 
-    const [[session]] = await db.query("SELECT session_id FROM game_sessions LIMIT 1");
-
-    if (session && alex && beatrix && charlie) {
-      await queryInterface.bulkInsert('players', [
-        {
-          session_id: session.session_id,
-          user_id: alex.user_id,
-          nickname: 'Alex',
-          score: 360,
-          last_seen_at: new Date(),
-        },
-        {
-          session_id: session.session_id,
-          user_id: beatrix.user_id,
-          nickname: 'Beatrix',
-          score: 330,
-          last_seen_at: new Date(),
-        },
-        {
-          session_id: session.session_id,
-          user_id: charlie.user_id,
-          nickname: 'Charlie',
-          score: 255,
-          last_seen_at: new Date(),
-        },
-      ]);
-    }
+    await queryInterface.bulkInsert('player_answers', [
+      {
+        session_id: player.session_id,
+        player_id: player.player_id,
+        question_id: choice.question_id,
+        choice_id: choice.choice_id,
+        is_correct: choice.is_correct,
+        points_awarded: 850,
+      },
+    ]);
   },
 
   async down(queryInterface) {
-    await queryInterface.bulkDelete('players', null, {});
+    await queryInterface.bulkDelete('player_answers', null, {});
   },
 };

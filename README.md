@@ -26,6 +26,8 @@ git clone [repository-url]
 cd cs313-game-api-template-main
 npm install
 
+```
+
 ## Demo accounts
 
 All seeded accounts share the demo password: `NightShift.exe-2026`
