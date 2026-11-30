@@ -9,6 +9,7 @@ function toJson(session) {
     status: session.status,
     max_players: session.max_players,
     current_position: session.current_position,
+    question_started_at: session.question_started_at || null,
     started_at: session.started_at,
     ended_at: session.ended_at,
   };
@@ -26,14 +27,15 @@ async function get(req, res) {
   res.status(200).json(toJson(session));
 }
 
-async function changeStatus(req, res) {
-  const { code, status } = matchedData(req);
-  const session = await sessionService.changeStatus(code, status, req.user);
+async function updateSession(req, res) {
+  const { code } = matchedData(req, { locations: ['params'] });
+  const changes = matchedData(req, { locations: ['body'] });
+  const session = await sessionService.updateSession(code, changes, req.user);
   res.status(200).json(toJson(session));
 }
 
 module.exports = {
   create,
   get,
-  changeStatus,
+  updateSession,
 };
