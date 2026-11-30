@@ -11,15 +11,14 @@ const sequelize = new Sequelize(
   dbConfig
 );
 
-// Models
 const User = require('./user')(sequelize, DataTypes);
 const Shift = require('./shift')(sequelize, DataTypes);
 const Question = require('./question')(sequelize, DataTypes);
 const Choice = require('./choice')(sequelize, DataTypes);
 const GameSession = require('./game-session')(sequelize, DataTypes);
 const Player = require('./player')(sequelize, DataTypes);
+const PlayerAnswer = require('./player-answer')(sequelize, DataTypes);
 
-// Associations (ERD Relationships)
 User.hasMany(Shift, { foreignKey: 'host_id' });
 Shift.belongsTo(User, { foreignKey: 'host_id', as: 'host' });
 
@@ -38,6 +37,9 @@ User.hasMany(GameSession, { foreignKey: 'host_id' });
 Player.belongsTo(User, { foreignKey: 'user_id' });
 User.hasMany(Player, { foreignKey: 'user_id' });
 
+Player.hasMany(PlayerAnswer, { foreignKey: 'player_id' });
+PlayerAnswer.belongsTo(Player, { foreignKey: 'player_id' });
+
 module.exports = {
   sequelize,
   Sequelize,
@@ -48,4 +50,5 @@ module.exports = {
   Choice,
   GameSession,
   Player,
+  PlayerAnswer,
 };

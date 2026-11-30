@@ -11,6 +11,11 @@ module.exports = {
     code: 'ALREADY_IN_GAME',
     message: 'You already have a seat in this game.',
   },
+  uq_player_question_answer: {
+    status: 409,
+    code: 'ALREADY_ANSWERED',
+    message: 'You have already answered this question.',
+  },
   users_school_id_key: {
     status: 409,
     code: 'SCHOOL_ID_TAKEN',

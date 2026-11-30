@@ -29,6 +29,16 @@ One entry per milestone, written the week you did it. Newest at the bottom.
 - AI tools: Used an AI coding assistant to structure the migration, Sequelize transaction service, and Postman multipart upload tests while running and verifying all 53 requests locally.
 
 ## M3 · Gameplay
+- Dates worked: [e.g. Nov 30, 2026] · Time spent: [e.g. 4 hours]
+- Goal: Implement server-timed gameplay (`GET /question`, `POST /answers`, `PATCH` next question, `GET /leaderboard`) and connect finished games to `GET /results`.
+- What I built: `db/migrations/...-add-gameplay-answers.js`, `db/seeders/...-demo-player-answers.js`, `src/models/player-answer.js`, `src/utils/scoring.js`, `src/repositories/answer.repository.js`, `src/services/gameplay.service.js`, `src/controllers/gameplay.controller.js`, updated `session` & `results.repository.js`, and the `"Play a whole game"` Postman folder (75 requests total, 109 assertions, 0 failed).
+- Evidence: [PR # link after opening PR] · `ca1df61`, `31a68cf`
+- Problem I hit: Accidentally pasted the new `demo-player-answers` seeder into `demo-players.js`, had a double-dot typo (`gameplay..service.js`) causing `MODULE_NOT_FOUND`, and needed to close the Module 2 session before running `"Play a whole game"` so `player1` would not hit `409 ALREADY_IN_GAME`.
+- How I solved it: Restored `demo-players.js` from `main` with `git checkout main -- ...`, created a separate `demo-player-answers` seeder, renamed `gameplay..service.js`, closed the earlier session in Module 2, and verified all 75 Postman requests pass after `npm run db:reset`.
+- Decision I made and why: Defined a player as `completed` in `/results` only when their `player_answers` count in that session equals or exceeds the shift's question count (at least 1). The cost is that players who disconnect mid-game get `completed: false` and `rank: null` even if they scored points on early questions, keeping podium ranks fair.
+- Changes to my design set: Added `game_sessions.question_started_at`, `player_answers` table (`uq_player_question_answer`), `GET /sessions/:code/question`, `POST /sessions/:code/answers`, `GET /sessions/:code/leaderboard`, and `current_position` support on `PATCH /sessions/:code`.
+- What I would explain to a classmate: The server stores `question_started_at` and computes `pointsFor(question, isCorrect, elapsedMs)` inside `POST /answers` before inserting the answer and incrementing `players.score` in one transaction, so clients cannot fake timestamps or points and concurrent answers never lose score updates.
+- AI tools: Used an AI coding assistant to structure the transaction-safe answer/scoring service, `UNION ALL` `/results` query, and 21-request gameplay Postman folder, while debugging and running all 75 tests locally.
 
 ## M4 · Automated tests and server preparation
 

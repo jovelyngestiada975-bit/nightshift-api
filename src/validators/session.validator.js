@@ -1,8 +1,7 @@
 'use strict';
 
-const { body, param } = require('express-validator');
+const { body, param, query } = require('express-validator');
 
-// Hub Contract rule 5: Anim na numero (6 digits) at hindi nagsisimula sa 0
 const codeParam = param('code')
   .matches(/^[1-9][0-9]{5}$/)
   .withMessage('the join code must be six digits');
@@ -15,11 +14,24 @@ const createRules = [
     .toInt(),
 ];
 
-const statusRules = [
+const patchRules = [
   codeParam,
   body('status')
+    .optional()
     .isIn(['RUNNING', 'CLOSED'])
     .withMessage('status must be RUNNING or CLOSED'),
+  body('current_position')
+    .optional()
+    .isInt({ min: 1 })
+    .withMessage('current_position must be a positive whole number')
+    .toInt(),
+  body().custom((value) => {
+    const sent = Object.keys(value || {});
+    if (!sent.some((k) => ['status', 'current_position'].includes(k))) {
+      throw new Error('send at least one of: status, current_position');
+    }
+    return true;
+  }),
 ];
 
 const joinRules = [
@@ -36,9 +48,38 @@ const joinRules = [
     .withMessage('nickname must be 2 to 24 characters long'),
 ];
 
+const answerRules = [
+  codeParam,
+  body('question_id')
+    .exists()
+    .withMessage('question_id is required')
+    .bail()
+    .isInt({ min: 1 })
+    .withMessage('question_id must be a positive whole number')
+    .toInt(),
+  body('choice_id')
+    .exists()
+    .withMessage('choice_id is required')
+    .bail()
+    .isInt({ min: 1 })
+    .withMessage('choice_id must be a positive whole number')
+    .toInt(),
+];
+
+const leaderboardRules = [
+  codeParam,
+  query('limit')
+    .optional()
+    .isInt({ min: 1, max: 50 })
+    .withMessage('limit must be between 1 and 50')
+    .toInt(),
+];
+
 module.exports = {
   codeParam,
   createRules,
-  statusRules,
+  patchRules,
   joinRules,
+  answerRules,
+  leaderboardRules,
 };
