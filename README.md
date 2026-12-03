@@ -28,6 +28,15 @@ npm install
 
 ```
 
+## How to run the tests
+
+Automated tests use a separate `<DB_NAME>_test` database (`nightshift_db_test`) so your development data is never wiped.
+
+```bash
+npm test
+npm run test:coverage
+
+
 ## Demo accounts
 
 All seeded accounts share the demo password: `NightShift.exe-2026`

@@ -41,6 +41,16 @@ One entry per milestone, written the week you did it. Newest at the bottom.
 - AI tools: Used an AI coding assistant to structure the transaction-safe answer/scoring service, `UNION ALL` `/results` query, and 21-request gameplay Postman folder, while debugging and running all 75 tests locally.
 
 ## M4 · Automated tests and server preparation
+- Dates worked: [e.g. Dec 3, 2026] · Time spent: [e.g. 3 hours]
+- Goal: Harden the server for Render deployment (`helmet`, `CORS`, `DATABASE_URL`) and build unit and HTTP test suites reaching at least 60% line coverage.
+- What I built: Updated `src/app.js`, `src/config/env.js`, `src/config/database.js`, `src/models/index.js`, `package.json` (`start:render`, `test`, `test:coverage`), `render.yaml`, `tests/setup/helpers.js`, 4 new unit test files (`scoring`, `auth.service`, `gameplay.service`, `question.service`), and 3 new `supertest` HTTP test files (`auth`, `shifts`, `gameplay`) — 9 suites, 32 tests passing, 86.07% line coverage.
+- Evidence: [PR # link after opening PR] · `48cd695`
+- Problem I hit: `sequelize-cli` was still listed in `devDependencies`, `models/index.js` did not read `use_env_variable`, and I accidentally pasted `package.json` over `render.yaml` before catching it.
+- How I solved it: Moved `sequelize-cli` into `dependencies`, added `use_env_variable` support in `models/index.js`, restored `render.yaml` from `main` with `git checkout main -- render.yaml`, and verified all 32 Jest + Supertest cases against `nightshift_db_test`.
+- Decision I made and why: Configured `CORS` to reject unlisted browser origins while permitting requests with no `Origin` header (`!origin`) so `curl`, Postman, and the Library Game Hub still work using `X-Hub-Key`. The cost is that browser frontends on new domains must be added to `CORS_ORIGINS`.
+- Changes to my design set: none (added test database naming `${DB_NAME}_test` when `NODE_ENV=test`).
+- What I would explain to a classmate: Unit tests mock repositories with `jest.mock(...)` so business rules run in milliseconds without touching PostgreSQL, while `supertest` HTTP tests run end-to-end through routes, validators, services, and `nightshift_db_test`.
+- AI tools: Used an AI coding assistant to help write edge-case unit mocks and `supertest` suites while verifying all 32 tests and 86.07% coverage locally.
 
 ## M5 · API documentation and deployment
 
