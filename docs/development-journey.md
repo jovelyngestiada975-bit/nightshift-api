@@ -5,7 +5,7 @@ Student: Jovelyn G. Pestaño · Section: 3-2 · Group: 1
 One entry per milestone, written the week you did it. Newest at the bottom.
 
 ## M1 · Accounts, passwords and tokens
-- Dates worked: [e.g. Nov 26 to Nov 27, 2026] · Time spent: [e.g. 4 hours]
+- Dates worked: Nov 26 to Nov 27, 2026 · Time spent: 4 hours
 - Goal: Replace the temporary X-Demo-User stand-in with real user registration, bcrypt password hashing, JWT login tokens, and admin role management.
 - What I built: `db/migrations/20261127133114-add-password-to-users.js`, `db/seeders/20261127133350-demo-passwords.js`, `src/validators/auth.validator.js`, `src/services/auth.service.js`, `src/services/user.service.js`, `src/controllers/auth.controller.js`, `src/controllers/user.controller.js`, `src/routes/auth.routes.js`, `src/routes/user.routes.js`, updated `src/errors/constraint-map.js`, `src/routes/index.js`, `src/config/env.js`, and the 38-request Postman suite in `postman/nightshift-week11.postman_collection.json`.
 - Evidence: [PR # link after opening PR] · `d3a97b5` (plus latest auth & Postman commits)
@@ -17,10 +17,10 @@ One entry per milestone, written the week you did it. Newest at the bottom.
 - AI tools: Used an AI coding assistant to debug `EADDRINUSE` / `env.bcryptRounds` / Newman 401 mismatches and to structure step-by-step M1 files while testing and verifying every endpoint locally.
 
 ## M2 · The question bank
-- Dates worked: [e.g. Nov 29, 2026] · Time spent: [e.g. 4 hours]
+- Dates worked: Nov 29, 2026 · Time spent: 3 to 4 hours
 - Goal: Add offset pagination, allow-listed sorting, search, transaction-safe nested questions/choices, and safe cover image uploads to shifts.
 - What I built: `db/migrations/...-create-questions-and-choices.js`, `db/migrations/...-add-cover-to-shifts.js`, `db/seeders/...-demo-questions.js`, `src/models/question.js`, `src/models/choice.js`, `src/repositories/question.repository.js`, `src/services/question.service.js`, `src/validators/question.validator.js`, `src/controllers/question.controller.js`, `src/routes/question.routes.js`, updated `shift` module + `src/app.js` `/uploads` static serving, and the `"Question bank"` Postman folder (53 total requests).
-- Evidence: [PR # link after opening PR] · `36f9502`, `b852da4`, `590e3fd`
+- Evidence: PR # link after opening PR · `36f9502`, `b852da4`, `590e3fd`
 - Problem I hit: Accidentally created `question.service.js` inside `src/repositories/` instead of `src/services/`, causing `MODULE_NOT_FOUND` on server startup, and running Newman without `db:reset` caused stale `409` collisions from earlier test runs.
 - How I solved it: Removed the stray file with `git rm`, moved the service to `src/services/question.service.js`, generated a >1 MB PNG fixture (`postman/fixtures/too-big.png`) for the 413 upload test, and verified 53/53 passing after `npm run db:reset`.
 - Decision I made and why: Made `PUT /shifts/:id/cover` store only the server-generated `/uploads/covers/...` path and reject shifts already linked to a `GameSession` with `409 SHIFT_IN_USE` when editing questions. The cost is that hosts must clone or create a new shift once a game has started using it, keeping historical game questions consistent.
@@ -29,7 +29,7 @@ One entry per milestone, written the week you did it. Newest at the bottom.
 - AI tools: Used an AI coding assistant to structure the migration, Sequelize transaction service, and Postman multipart upload tests while running and verifying all 53 requests locally.
 
 ## M3 · Gameplay
-- Dates worked: [e.g. Nov 30, 2026] · Time spent: [e.g. 4 hours]
+- Dates worked: Nov 30, 2026· Time spent: more than 4 hours
 - Goal: Implement server-timed gameplay (`GET /question`, `POST /answers`, `PATCH` next question, `GET /leaderboard`) and connect finished games to `GET /results`.
 - What I built: `db/migrations/...-add-gameplay-answers.js`, `db/seeders/...-demo-player-answers.js`, `src/models/player-answer.js`, `src/utils/scoring.js`, `src/repositories/answer.repository.js`, `src/services/gameplay.service.js`, `src/controllers/gameplay.controller.js`, updated `session` & `results.repository.js`, and the `"Play a whole game"` Postman folder (75 requests total, 109 assertions, 0 failed).
 - Evidence: [PR # link after opening PR] · `ca1df61`, `31a68cf`
