@@ -5,10 +5,11 @@ const currentUser = require('../middlewares/current-user');
 
 const router = Router();
 
-// Public / Hub Contract endpoints
+// Public / Hub Contract endpoints & API documentation
 router.use('/health', require('./health.routes'));
 router.use('/game-info', require('./game-info.routes'));
 router.use('/results', require('./results.routes'));
+router.use(require('./docs.routes'));
 
 // From here on, req.user is set from the Authorization: Bearer <token> header
 router.use(currentUser);
