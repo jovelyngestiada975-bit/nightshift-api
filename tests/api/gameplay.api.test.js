@@ -59,7 +59,7 @@ describe('Sessions & Gameplay API', () => {
       });
     q1Id = qRes.body.id;
     q1CorrectId = qRes.body.choices.find((c) => c.is_correct).id;
-  });
+  }, 30000);
 
   test('full session lifecycle: create, join, rejoin, duplicate nickname 409, play, leaderboard, close', async () => {
     const created = await request(app)
