@@ -9,7 +9,7 @@ Backend API for NightShift.exe, a survival-horror tournament game for the SorSU 
 >>>>>>> Stashed changes
 CS 313 Software Engineering 1, A.Y. 2026-2027.
 
-- Developer: Jovelyn Pestaño (jovelyngestiada975-bit), BSCS 3-1
+- Developer: Jovelyn Pestaño (jovelyngestiada975-bit), BSCS 3-2
 - Group and game concept: Group 1 (NightShift.exe)
 
 This is my own build of my group's game concept. Every commit in this repository was made by me, with Git, on my own computer or in my own Codespace.
@@ -109,3 +109,13 @@ Deployment steps:
 4. Verify `https://nightshift-api-jovelyn.onrender.com/api/v1/health` returns `"database": "up"`.
 5. Open `https://nightshift-api-jovelyn.onrender.com/api/v1/docs/` to verify Swagger UI.
 >>>>>>> Stashed changes
+
+## SE1 Portfolio and Documentation
+
+- [Technical Specification](docs/technical-spec.md)
+- [Data Dictionary](docs/data-dictionary.md)
+- [API Reference](docs/api-reference.md)
+- [User Guide](docs/user-guide.md)
+- [SE2 Handoff](docs/se2-handoff.md)
+- [Development Journey](docs/development-journey.md)
+- [Changelog](CHANGELOG.md)
